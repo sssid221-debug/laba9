@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="lab10.CalculatorController" spacing="8">
+    <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+    <Label fx:id="statusLabel" maxWidth="Infinity" alignment="CENTER_RIGHT" style="-fx-font-size: 14;"/>
+    <Label fx:id="displayLabel" text="0" maxWidth="Infinity" alignment="CENTER_RIGHT" style="-fx-font-size: 28;"/>
+    <GridPane hgap="6" vgap="6" VBox.vgrow="ALWAYS">
+        <columnConstraints>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+            <ColumnConstraints percentWidth="25"/>
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+            <RowConstraints percentHeight="20"/>
+        </rowConstraints>
+        <children>
+            <Button text="C" onAction="#onClear" GridPane.rowIndex="0" GridPane.columnIndex="0" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="⌫" onAction="#onBackspace" GridPane.rowIndex="0" GridPane.columnIndex="1" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="±" onAction="#onSign" GridPane.rowIndex="0" GridPane.columnIndex="2" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="÷" onAction="#onInput" userData="/" GridPane.rowIndex="0" GridPane.columnIndex="3" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="7" onAction="#onInput" userData="7" GridPane.rowIndex="1" GridPane.columnIndex="0" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="8" onAction="#onInput" userData="8" GridPane.rowIndex="1" GridPane.columnIndex="1" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="9" onAction="#onInput" userData="9" GridPane.rowIndex="1" GridPane.columnIndex="2" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="×" onAction="#onInput" userData="*" GridPane.rowIndex="1" GridPane.columnIndex="3" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="4" onAction="#onInput" userData="4" GridPane.rowIndex="2" GridPane.columnIndex="0" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="5" onAction="#onInput" userData="5" GridPane.rowIndex="2" GridPane.columnIndex="1" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="6" onAction="#onInput" userData="6" GridPane.rowIndex="2" GridPane.columnIndex="2" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="−" onAction="#onInput" userData="-" GridPane.rowIndex="2" GridPane.columnIndex="3" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="1" onAction="#onInput" userData="1" GridPane.rowIndex="3" GridPane.columnIndex="0" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="2" onAction="#onInput" userData="2" GridPane.rowIndex="3" GridPane.columnIndex="1" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="3" onAction="#onInput" userData="3" GridPane.rowIndex="3" GridPane.columnIndex="2" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="+" onAction="#onInput" userData="+" GridPane.rowIndex="3" GridPane.columnIndex="3" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="0" onAction="#onInput" userData="0" GridPane.rowIndex="4" GridPane.columnIndex="0" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="." onAction="#onInput" userData="." GridPane.rowIndex="4" GridPane.columnIndex="1" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+            <Button text="=" onAction="#onInput" userData="=" GridPane.rowIndex="4" GridPane.columnIndex="2" GridPane.columnSpan="2" maxWidth="Infinity" maxHeight="Infinity" focusTraversable="false" style="-fx-font-size: 20;"/>
+        </children>
+    </GridPane>
+</VBox>
